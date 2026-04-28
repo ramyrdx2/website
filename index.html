@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SweetBox – Premium Dessert Delivery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     SPLASH SCREEN
+═══════════════════════════════════════════ -->
+<div id="page-splash" class="page active">
+  <div class="splash-bg">
+    <div class="splash-blob blob1"></div>
+    <div class="splash-blob blob2"></div>
+    <div class="splash-blob blob3"></div>
+  </div>
+  <div class="splash-content">
+    <div class="splash-logo">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="80" height="80" rx="24" fill="url(#lg1)"/>
+        <path d="M20 52 C20 44 28 38 40 38 C52 38 60 44 60 52 L60 56 C60 58 58 60 56 60 L24 60 C22 60 20 58 20 56Z" fill="white" opacity="0.95"/>
+        <path d="M30 38 C30 30 34 24 40 24 C46 24 50 30 50 38" stroke="white" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.9"/>
+        <circle cx="34" cy="48" r="3" fill="#ff4da6"/>
+        <circle cx="40" cy="46" r="3" fill="#ff85c1"/>
+        <circle cx="46" cy="48" r="3" fill="#ff4da6"/>
+        <path d="M36 56 Q40 52 44 56" stroke="#ff4da6" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#ff4da6"/>
+            <stop offset="1" stop-color="#c026d3"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <h1 class="splash-title">SweetBox</h1>
+    <p class="splash-sub">Premium Desserts, Delivered</p>
+    <div class="splash-loader">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     ONBOARDING
+═══════════════════════════════════════════ -->
+<div id="page-onboarding" class="page">
+  <div class="onboard-skip" id="onboard-skip">Skip</div>
+
+  <div class="onboard-slides-wrapper">
+    <!-- Slide 1 -->
+    <div class="onboard-slide active" data-slide="0">
+      <div class="onboard-illustration">
+        <svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg">
+          <!-- Plate -->
+          <ellipse cx="150" cy="210" rx="100" ry="18" fill="#1e1e2e"/>
+          <!-- Cake base -->
+          <rect x="80" y="155" width="140" height="55" rx="10" fill="#2a1a2e"/>
+          <rect x="80" y="155" width="140" height="20" rx="0" fill="#3d2244"/>
+          <!-- Frosting drips -->
+          <path d="M90 155 Q100 140 110 155 Q120 140 130 155 Q140 140 150 155 Q160 140 170 155 Q180 140 190 155 Q200 140 210 155" stroke="#ff66b2" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M95 155 Q98 165 95 175" stroke="#ff85c1" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M135 155 Q138 168 135 178" stroke="#ff85c1" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M175 155 Q178 163 175 172" stroke="#ff85c1" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <!-- Top layer -->
+          <rect x="95" y="110" width="110" height="48" rx="8" fill="#2a1a2e"/>
+          <rect x="95" y="110" width="110" height="18" rx="0" fill="#3d2244"/>
+          <path d="M105 110 Q115 96 125 110 Q135 96 145 110 Q155 96 165 110 Q175 96 185 110 Q195 96 205 110" stroke="#ff4da6" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <!-- Candles -->
+          <rect x="130" y="88" width="8" height="24" rx="3" fill="#ffd700"/>
+          <rect x="162" y="92" width="8" height="20" rx="3" fill="#ffd700"/>
+          <!-- Flames -->
+          <ellipse cx="134" cy="85" rx="5" ry="7" fill="#ff8c00" opacity="0.9"/>
+          <ellipse cx="134" cy="84" rx="3" ry="5" fill="#ffdd00"/>
+          <ellipse cx="166" cy="89" rx="5" ry="7" fill="#ff8c00" opacity="0.9"/>
+          <ellipse cx="166" cy="88" rx="3" ry="5" fill="#ffdd00"/>
+          <!-- Stars -->
+          <text x="40" y="80" font-size="18" fill="#ff4da6" opacity="0.6">✦</text>
+          <text x="240" y="100" font-size="14" fill="#ff85c1" opacity="0.5">✦</text>
+          <text x="60" y="140" font-size="10" fill="#ff4da6" opacity="0.4">✦</text>
+          <text x="255" y="160" font-size="12" fill="#ff66b2" opacity="0.5">✦</text>
+          <!-- Sprinkles -->
+          <rect x="100" y="170" width="12" height="4" rx="2" fill="#ff4da6" transform="rotate(-30 100 170)"/>
+          <rect x="170" y="175" width="12" height="4" rx="2" fill="#ff85c1" transform="rotate(20 170 175)"/>
+          <rect x="120" y="180" width="10" height="4" rx="2" fill="#ffd700" transform="rotate(15 120 180)"/>
+          <rect x="190" y="168" width="10" height="4" rx="2" fill="#ff4da6" transform="rotate(-20 190 168)"/>
+        </svg>
+      </div>
+      <div class="onboard-text">
+        <h2>Choose Your <span class="gradient-text">Sweets</span></h2>
+        <p>Explore hundreds of handcrafted dessert boxes curated by top pastry chefs.</p>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="onboard-slide" data-slide="1">
+      <div class="onboard-illustration">
+        <svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg">
+          <!-- Gift box -->
+          <rect x="75" y="135" width="150" height="100" rx="12" fill="#2a1a2e"/>
+          <rect x="75" y="155" width="150" height="6" fill="#ff4da6" opacity="0.8"/>
+          <rect x="144" y="135" width="12" height="100" fill="#ff4da6" opacity="0.8"/>
+          <!-- Lid -->
+          <rect x="65" y="115" width="170" height="30" rx="8" fill="#3d2244"/>
+          <rect x="65" y="125" width="170" height="8" fill="#ff66b2" opacity="0.7"/>
+          <rect x="138" y="105" width="24" height="38" fill="#ff66b2" opacity="0.7"/>
+          <!-- Bow -->
+          <path d="M150 105 C130 90 110 95 120 108 C130 118 148 108 150 105" fill="#ff4da6"/>
+          <path d="M150 105 C170 90 190 95 180 108 C170 118 152 108 150 105" fill="#ff85c1"/>
+          <circle cx="150" cy="106" r="8" fill="#ff4da6"/>
+          <!-- Stars on box -->
+          <circle cx="105" cy="178" r="4" fill="#ff85c1" opacity="0.5"/>
+          <circle cx="195" cy="195" r="3" fill="#ff4da6" opacity="0.5"/>
+          <!-- Floating coins/badges -->
+          <circle cx="60" cy="100" r="22" fill="#1e1e2e" stroke="#ff4da6" stroke-width="2"/>
+          <text x="50" y="106" font-size="14" fill="#ff4da6" font-weight="bold">%</text>
+          <circle cx="240" cy="130" r="18" fill="#1e1e2e" stroke="#ff85c1" stroke-width="2"/>
+          <text x="231" y="136" font-size="13" fill="#ff85c1">★</text>
+          <!-- Sparkles -->
+          <text x="35" y="55" font-size="20" fill="#ff4da6" opacity="0.7">✦</text>
+          <text x="250" y="70" font-size="14" fill="#ff85c1" opacity="0.6">✦</text>
+          <text x="260" y="180" font-size="10" fill="#ff4da6" opacity="0.5">✦</text>
+        </svg>
+      </div>
+      <div class="onboard-text">
+        <h2>Get Special <span class="gradient-text">Offers</span></h2>
+        <p>Exclusive deals and personalized discounts just for you. Save more, indulge more.</p>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="onboard-slide" data-slide="2">
+      <div class="onboard-illustration">
+        <svg viewBox="0 0 300 260" xmlns="http://www.w3.org/2000/svg">
+          <!-- Road -->
+          <ellipse cx="150" cy="230" rx="130" ry="14" fill="#1a1a2e" opacity="0.6"/>
+          <!-- Scooter body -->
+          <rect x="90" y="170" width="120" height="40" rx="12" fill="#2a1a2e"/>
+          <rect x="80" y="175" width="50" height="25" rx="8" fill="#3d2244"/>
+          <!-- Delivery box on scooter -->
+          <rect x="110" y="145" width="70" height="50" rx="8" fill="#ff4da6" opacity="0.9"/>
+          <rect x="110" y="145" width="70" height="12" rx="4" fill="#c026d3"/>
+          <rect x="108" y="148" width="74" height="4" rx="2" fill="#ff85c1" opacity="0.6"/>
+          <text x="120" y="182" font-size="20" fill="white">🎁</text>
+          <!-- Wheels -->
+          <circle cx="105" cy="210" r="20" fill="#1e1e2e" stroke="#ff4da6" stroke-width="3"/>
+          <circle cx="105" cy="210" r="10" fill="#2a1a2e"/>
+          <circle cx="105" cy="210" r="4" fill="#ff4da6"/>
+          <circle cx="195" cy="210" r="20" fill="#1e1e2e" stroke="#ff4da6" stroke-width="3"/>
+          <circle cx="195" cy="210" r="10" fill="#2a1a2e"/>
+          <circle cx="195" cy="210" r="4" fill="#ff4da6"/>
+          <!-- Handlebar -->
+          <rect x="195" y="168" width="5" height="30" rx="2" fill="#3d2244"/>
+          <rect x="190" y="165" width="15" height="6" rx="3" fill="#555"/>
+          <!-- Speed lines -->
+          <line x1="30" y1="185" x2="75" y2="185" stroke="#ff4da6" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+          <line x1="20" y1="198" x2="78" y2="198" stroke="#ff85c1" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+          <line x1="35" y1="210" x2="76" y2="210" stroke="#ff4da6" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+          <!-- Stars -->
+          <text x="220" y="80" font-size="18" fill="#ff4da6" opacity="0.6">✦</text>
+          <text x="50" y="100" font-size="14" fill="#ff85c1" opacity="0.5">✦</text>
+          <!-- Clock -->
+          <circle cx="245" cy="155" r="22" fill="#1e1e2e" stroke="#ff66b2" stroke-width="2"/>
+          <text x="235" y="161" font-size="12" fill="#ff66b2">30m</text>
+        </svg>
+      </div>
+      <div class="onboard-text">
+        <h2>Fast <span class="gradient-text">Delivery</span></h2>
+        <p>Fresh desserts at your door in 30 minutes or less. Happiness, guaranteed.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dots -->
+  <div class="onboard-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+  <div class="onboard-actions">
+    <button class="btn-secondary" id="onboard-prev" style="visibility:hidden">Back</button>
+    <button class="btn-primary" id="onboard-next">Next</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     SIGN IN PAGE
+═══════════════════════════════════════════ -->
+<div id="page-signin" class="page">
+  <div class="signin-top">
+    <div class="signin-logo">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="48" height="48" rx="14" fill="url(#lg2)"/>
+        <path d="M12 32 C12 26 18 22 24 22 C30 22 36 26 36 32 L36 35 C36 36.5 34.5 38 33 38 L15 38 C13.5 38 12 36.5 12 35Z" fill="white" opacity="0.95"/>
+        <path d="M18 22 C18 17 20.5 13 24 13 C27.5 13 30 17 30 22" stroke="white" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.9"/>
+        <circle cx="20" cy="29" r="2" fill="#ff4da6"/>
+        <circle cx="24" cy="27.5" r="2" fill="#ff85c1"/>
+        <circle cx="28" cy="29" r="2" fill="#ff4da6"/>
+        <defs>
+          <linearGradient id="lg2" x1="0" y1="0" x2="48" y2="48">
+            <stop stop-color="#ff4da6"/><stop offset="1" stop-color="#c026d3"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+    <h2 class="signin-brand">SweetBox</h2>
+    <p class="signin-tagline">Sign in to continue</p>
+  </div>
+
+  <div class="signin-form-card">
+    <div class="form-group">
+      <label>Email</label>
+      <div class="input-wrap">
+        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg>
+        <input type="email" placeholder="hello@sweetbox.com" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Password</label>
+      <div class="input-wrap">
+        <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        <input type="password" placeholder="••••••••" id="pass-input"/>
+        <button class="eye-btn" id="eye-btn" onclick="togglePass()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="forgot-row"><a href="#" class="forgot-link">Forgot password?</a></div>
+    <button class="btn-primary full-width ripple" onclick="navigate('home')">Sign In</button>
+
+    <div class="divider"><span>or continue with</span></div>
+
+    <div class="social-btns">
+      <button class="social-btn" onclick="navigate('home')">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+        Google
+      </button>
+      <button class="social-btn" onclick="navigate('home')">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="#1877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        Facebook
+      </button>
+      <button class="social-btn" onclick="navigate('home')">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+        Apple
+      </button>
+    </div>
+
+    <button class="skip-link" onclick="navigate('home')">Skip for now →</button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     HOME PAGE
+═══════════════════════════════════════════ -->
+<div id="page-home" class="page">
+  <div class="page-scroll">
+    <!-- Header -->
+    <div class="home-header">
+      <div class="header-left">
+        <div class="location-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#ff4da6"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span class="location-text">New York, USA</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="#888"><path d="M7 10l5 5 5-5z"/></svg>
+        </div>
+        <h2 class="greeting">Good morning! 👋</h2>
+      </div>
+      <button class="avatar-btn" onclick="navigate('profile')">
+        <div class="avatar">JD</div>
+        <span class="notif-badge">3</span>
+      </button>
+    </div>
+
+    <!-- Search -->
+    <div class="search-bar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" placeholder="Search desserts, boxes..." class="search-input" />
+      <button class="filter-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff4da6" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+      </button>
+    </div>
+
+    <!-- Featured Banner -->
+    <div class="featured-banner">
+      <div class="featured-tag">🔥 Today's Special</div>
+      <div class="featured-content">
+        <div class="featured-text">
+          <h3>Premium<br>Chocolate Box</h3>
+          <p>Handcrafted Belgian<br>chocolates, 24 pcs</p>
+          <div class="featured-price">
+            <span class="price-new">$34.99</span>
+            <span class="price-old">$49.99</span>
+          </div>
+          <button class="btn-primary small" onclick="openProduct('choco-premium')">Order Now</button>
+        </div>
+        <div class="featured-img">
+          <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="70" cy="70" r="60" fill="#2a1a2e" opacity="0.7"/>
+            <!-- Box -->
+            <rect x="30" y="55" width="80" height="60" rx="8" fill="#1e0a1e"/>
+            <rect x="30" y="55" width="80" height="15" rx="4" fill="#ff4da6" opacity="0.8"/>
+            <rect x="65" y="40" width="10" height="38" fill="#ff66b2" opacity="0.7"/>
+            <rect x="30" y="62" width="80" height="4" fill="#ff85c1" opacity="0.4"/>
+            <!-- Chocolates inside -->
+            <rect x="42" y="80" width="14" height="14" rx="3" fill="#3d1a0a"/>
+            <rect x="60" y="80" width="14" height="14" rx="3" fill="#5c2a10"/>
+            <rect x="78" y="80" width="14" height="14" rx="3" fill="#3d1a0a"/>
+            <rect x="96" y="80" width="14" height="14" rx="3" fill="#5c2a10"/>
+            <rect x="42" y="98" width="14" height="10" rx="3" fill="#5c2a10"/>
+            <rect x="60" y="98" width="14" height="10" rx="3" fill="#3d1a0a"/>
+            <rect x="78" y="98" width="14" height="10" rx="3" fill="#5c2a10"/>
+            <rect x="96" y="98" width="14" height="10" rx="3" fill="#3d1a0a"/>
+            <!-- Bow -->
+            <path d="M70 40 C58 28 45 32 52 42 C59 50 69 42 70 40" fill="#ff4da6"/>
+            <path d="M70 40 C82 28 95 32 88 42 C81 50 71 42 70 40" fill="#ff85c1"/>
+            <circle cx="70" cy="41" r="6" fill="#ff4da6"/>
+            <!-- Stars -->
+            <text x="20" y="35" font-size="12" fill="#ff4da6" opacity="0.6">✦</text>
+            <text x="110" y="30" font-size="10" fill="#ff85c1" opacity="0.5">✦</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="section-header">
+      <h3>Categories</h3>
+      <button class="see-all" onclick="navigate('categories')">See All</button>
+    </div>
+    <div class="categories-scroll">
+      <button class="cat-chip active" data-cat="all">All</button>
+      <button class="cat-chip" data-cat="cakes">🎂 Cakes</button>
+      <button class="cat-chip" data-cat="donuts">🍩 Donuts</button>
+      <button class="cat-chip" data-cat="chocolates">🍫 Chocolates</button>
+      <button class="cat-chip" data-cat="cupcakes">🧁 Cupcakes</button>
+      <button class="cat-chip" data-cat="macarons">🍬 Macarons</button>
+    </div>
+
+    <!-- Popular Items -->
+    <div class="section-header">
+      <h3>Popular Now</h3>
+      <span class="section-sub">Based on orders</span>
+    </div>
+    <div class="products-grid" id="home-products">
+      <!-- Injected by JS -->
+    </div>
+
+  </div><!-- end page-scroll -->
+
+  <!-- Bottom Nav -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" onclick="navigate('home')">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="nav-item" onclick="navigate('categories')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Browse</span>
+    </button>
+    <button class="nav-item cart-nav" onclick="navigate('cart')">
+      <div class="cart-nav-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 16.1 6.1 17 7 17h11v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63H16c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.46 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </div>
+      <span>Cart</span>
+    </button>
+    <button class="nav-item" onclick="navigate('profile')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      <span>Profile</span>
+    </button>
+  </nav>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     CATEGORIES PAGE
+═══════════════════════════════════════════ -->
+<div id="page-categories" class="page">
+  <div class="page-scroll">
+    <div class="page-header">
+      <button class="back-btn" onclick="navigate('home')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      </button>
+      <h2>All Categories</h2>
+      <div style="width:40px"></div>
+    </div>
+
+    <div class="categories-grid" id="categories-grid">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+
+  <!-- Bottom Nav -->
+  <nav class="bottom-nav">
+    <button class="nav-item" onclick="navigate('home')">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="nav-item active" onclick="navigate('categories')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Browse</span>
+    </button>
+    <button class="nav-item cart-nav" onclick="navigate('cart')">
+      <div class="cart-nav-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 16.1 6.1 17 7 17h11v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63H16c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.46 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+        <span class="cart-count" id="cart-count-cat">0</span>
+      </div>
+      <span>Cart</span>
+    </button>
+    <button class="nav-item" onclick="navigate('profile')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      <span>Profile</span>
+    </button>
+  </nav>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PRODUCT DETAIL PAGE
+═══════════════════════════════════════════ -->
+<div id="page-product" class="page">
+  <div class="product-hero" id="product-hero">
+    <button class="back-btn floating" onclick="navigate('home')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="fav-btn floating" id="product-fav-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+    </button>
+    <div class="product-hero-img" id="product-hero-img"></div>
+  </div>
+
+  <div class="product-sheet">
+    <div class="product-drag-handle"></div>
+
+    <div class="product-title-row">
+      <div>
+        <h2 id="product-name">Premium Chocolate Box</h2>
+        <div class="product-meta">
+          <span class="rating-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#ffd700"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+            <span id="product-rating">4.9</span>
+          </span>
+          <span class="meta-sep">•</span>
+          <span class="meta-text" id="product-reviews">248 reviews</span>
+          <span class="meta-sep">•</span>
+          <span class="delivery-badge">🚀 30 min</span>
+        </div>
+      </div>
+      <div class="product-price" id="product-price">$34.99</div>
+    </div>
+
+    <p class="product-desc" id="product-desc">Indulge in our signature Belgian chocolate collection. Each box contains 24 hand-selected pralines, truffles, and ganaches crafted by our master chocolatier.</p>
+
+    <!-- Add-ons -->
+    <h4 class="addon-title">Customize Your Box</h4>
+    <div class="addons-list">
+      <label class="addon-item">
+        <div class="addon-info">
+          <span class="addon-name">Extra Chocolate Layer</span>
+          <span class="addon-price">+$4.00</span>
+        </div>
+        <input type="checkbox" class="addon-check" data-price="4.00" />
+        <span class="custom-check"></span>
+      </label>
+      <label class="addon-item">
+        <div class="addon-info">
+          <span class="addon-name">Premium Gift Wrapping</span>
+          <span class="addon-price">+$5.00</span>
+        </div>
+        <input type="checkbox" class="addon-check" data-price="5.00" />
+        <span class="custom-check"></span>
+      </label>
+      <label class="addon-item">
+        <div class="addon-info">
+          <span class="addon-name">Custom Message Card</span>
+          <span class="addon-price">+$2.00</span>
+        </div>
+        <input type="checkbox" class="addon-check" data-price="2.00" />
+        <span class="custom-check"></span>
+      </label>
+      <label class="addon-item">
+        <div class="addon-info">
+          <span class="addon-name">Dry Ice (stays fresh longer)</span>
+          <span class="addon-price">+$3.00</span>
+        </div>
+        <input type="checkbox" class="addon-check" data-price="3.00" />
+        <span class="custom-check"></span>
+      </label>
+    </div>
+
+    <!-- Quantity -->
+    <div class="qty-row">
+      <span class="qty-label">Quantity</span>
+      <div class="qty-control">
+        <button class="qty-btn" id="qty-minus">−</button>
+        <span class="qty-value" id="qty-value">1</span>
+        <button class="qty-btn" id="qty-plus">+</button>
+      </div>
+    </div>
+
+    <div class="product-footer">
+      <div class="total-display">
+        <span class="total-label">Total</span>
+        <span class="total-val" id="product-total">$34.99</span>
+      </div>
+      <button class="btn-primary add-cart-btn ripple" id="add-to-cart-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 16.1 6.1 17 7 17h11v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63H16c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.46 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     CART PAGE
+═══════════════════════════════════════════ -->
+<div id="page-cart" class="page">
+  <div class="page-scroll">
+    <div class="page-header">
+      <button class="back-btn" onclick="navigate('home')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      </button>
+      <h2>My Cart</h2>
+      <button class="clear-btn" id="clear-cart-btn">Clear</button>
+    </div>
+
+    <div id="cart-empty" class="cart-empty" style="display:none">
+      <div class="cart-empty-icon">🛒</div>
+      <h3>Your cart is empty</h3>
+      <p>Add some sweet delights to your cart</p>
+      <button class="btn-primary" onclick="navigate('home')">Browse Desserts</button>
+    </div>
+
+    <div id="cart-items-list"></div>
+
+    <!-- Promo Code -->
+    <div class="promo-section" id="promo-section">
+      <h4>Promo Code</h4>
+      <div class="promo-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+        <input type="text" placeholder="Enter code (try SWEET20)" id="promo-input" />
+        <button class="promo-apply-btn" id="promo-apply-btn">Apply</button>
+      </div>
+      <div id="promo-msg" class="promo-msg"></div>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="order-summary" id="order-summary">
+      <h4>Order Summary</h4>
+      <div class="summary-row"><span>Subtotal</span><span id="subtotal-val">$0.00</span></div>
+      <div class="summary-row"><span>Delivery</span><span>$2.99</span></div>
+      <div class="summary-row discount-row" id="discount-row" style="display:none">
+        <span>Discount (20%)</span><span id="discount-val" class="discount-text">-$0.00</span>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row total-row"><span>Total</span><span id="cart-total-val">$0.00</span></div>
+    </div>
+
+    <button class="btn-primary full-width ripple" id="checkout-btn" onclick="navigate('checkout')">
+      Proceed to Checkout
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     CHECKOUT PAGE
+═══════════════════════════════════════════ -->
+<div id="page-checkout" class="page">
+  <div class="page-scroll">
+    <div class="page-header">
+      <button class="back-btn" onclick="navigate('cart')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      </button>
+      <h2>Checkout</h2>
+      <div style="width:40px"></div>
+    </div>
+
+    <!-- Delivery Address -->
+    <div class="checkout-section">
+      <h4>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="#ff4da6"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        Delivery Address
+      </h4>
+      <div class="address-card selected">
+        <div class="address-icon">🏠</div>
+        <div class="address-info">
+          <strong>Home</strong>
+          <p>123 Sweet Street, Brooklyn, NY 11201</p>
+        </div>
+        <span class="selected-badge">✓</span>
+      </div>
+      <div class="address-card" onclick="selectAddress(this)">
+        <div class="address-icon">💼</div>
+        <div class="address-info">
+          <strong>Office</strong>
+          <p>456 Business Ave, Manhattan, NY 10001</p>
+        </div>
+      </div>
+      <button class="add-address-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4da6" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        Add New Address
+      </button>
+    </div>
+
+    <!-- Payment Method -->
+    <div class="checkout-section">
+      <h4>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4da6" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        Payment Method
+      </h4>
+      <div class="payment-options">
+        <label class="payment-option selected" id="pay-cash">
+          <input type="radio" name="payment" value="cash" checked />
+          <div class="pay-icon">💵</div>
+          <span>Cash on Delivery</span>
+          <span class="pay-radio"></span>
+        </label>
+        <label class="payment-option" id="pay-card">
+          <input type="radio" name="payment" value="card" />
+          <div class="pay-icon">💳</div>
+          <span>Credit / Debit Card</span>
+          <span class="pay-radio"></span>
+        </label>
+        <label class="payment-option" id="pay-wallet">
+          <input type="radio" name="payment" value="wallet" />
+          <div class="pay-icon">📱</div>
+          <span>Digital Wallet</span>
+          <span class="pay-radio"></span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="checkout-section">
+      <h4>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff4da6" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        Order Summary
+      </h4>
+      <div id="checkout-items"></div>
+      <div class="checkout-totals">
+        <div class="summary-row"><span>Subtotal</span><span id="co-subtotal">$0.00</span></div>
+        <div class="summary-row"><span>Delivery</span><span>$2.99</span></div>
+        <div class="summary-row total-row"><span>Total</span><span id="co-total">$0.00</span></div>
+      </div>
+    </div>
+
+    <button class="btn-primary full-width ripple" onclick="confirmOrder()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+      Confirm Order
+    </button>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PROFILE PAGE
+═══════════════════════════════════════════ -->
+<div id="page-profile" class="page">
+  <div class="page-scroll">
+    <div class="page-header">
+      <button class="back-btn" onclick="navigate('home')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      </button>
+      <h2>Profile</h2>
+      <div style="width:40px"></div>
+    </div>
+
+    <!-- User Card -->
+    <div class="profile-card">
+      <div class="profile-avatar">JD</div>
+      <div class="profile-info">
+        <h3>Noufel</h3>
+        <p>noufelCh@gmail.com</p>
+        <div class="profile-badge">⭐ Sweet VIP</div>
+      </div>
+      <button class="edit-profile-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+      </button>
+    </div>
+
+    <!-- Stats -->
+    <div class="profile-stats">
+      <div class="stat-item">
+        <span class="stat-val">24</span>
+        <span class="stat-lbl">Orders</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-val">8</span>
+        <span class="stat-lbl">Favorites</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-val">$284</span>
+        <span class="stat-lbl">Spent</span>
+      </div>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <div class="settings-group">
+      <div class="settings-item toggle-item">
+        <div class="settings-icon-wrap pink">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </div>
+        <span class="settings-label">Dark Mode</span>
+        <div class="toggle-switch active" id="dark-toggle" onclick="toggleDarkMode()">
+          <div class="toggle-thumb"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Settings List -->
+    <div class="settings-group">
+      <div class="settings-item" onclick="rippleEffect(this)">
+        <div class="settings-icon-wrap orange">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+        </div>
+        <span class="settings-label">My Orders</span>
+        <svg class="settings-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </div>
+      <div class="settings-item" onclick="rippleEffect(this)">
+        <div class="settings-icon-wrap pink">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <span class="settings-label">Favorites</span>
+        <svg class="settings-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </div>
+      <div class="settings-item" onclick="rippleEffect(this)">
+        <div class="settings-icon-wrap blue">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+        </div>
+        <span class="settings-label">Notifications</span>
+        <svg class="settings-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </div>
+      <div class="settings-item" onclick="rippleEffect(this)">
+        <div class="settings-icon-wrap green">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+        </div>
+        <span class="settings-label">Privacy & Security</span>
+        <svg class="settings-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </div>
+      <div class="settings-item" onclick="rippleEffect(this)">
+        <div class="settings-icon-wrap gray">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></svg>
+        </div>
+        <span class="settings-label">Settings</span>
+        <svg class="settings-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </div>
+    </div>
+
+    <button class="logout-btn" onclick="navigate('signin')">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      Sign Out
+    </button>
+  </div>
+
+  <!-- Bottom Nav -->
+  <nav class="bottom-nav">
+    <button class="nav-item" onclick="navigate('home')">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+      <span>Home</span>
+    </button>
+    <button class="nav-item" onclick="navigate('categories')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>Browse</span>
+    </button>
+    <button class="nav-item cart-nav" onclick="navigate('cart')">
+      <div class="cart-nav-icon">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96C5 16.1 6.1 17 7 17h11v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63H16c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1 1 0 0020.46 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+        <span class="cart-count" id="cart-count-prof">0</span>
+      </div>
+      <span>Cart</span>
+    </button>
+    <button class="nav-item active" onclick="navigate('profile')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      <span>Profile</span>
+    </button>
+  </nav>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     ORDER SUCCESS POPUP
+═══════════════════════════════════════════ -->
+<div id="success-overlay" class="overlay-backdrop" style="display:none">
+  <div class="success-popup">
+    <div class="success-anim">
+      <div class="success-ring ring1"></div>
+      <div class="success-ring ring2"></div>
+      <div class="success-check">
+        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="30" r="28" fill="url(#sg1)" />
+          <path d="M18 30l9 9 15-18" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="sg1" x1="0" y1="0" x2="60" y2="60">
+              <stop stop-color="#ff4da6"/><stop offset="1" stop-color="#c026d3"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+    <h2 class="success-title">Order Confirmed! 🎉</h2>
+    <p class="success-msg">Your sweet box is being prepared with love. Estimated delivery: <strong>25–35 minutes</strong>.</p>
+    <div class="success-order-id">Order #SB-<span id="order-id">7842</span></div>
+    <button class="btn-primary full-width" onclick="closeSuccess()">Track My Order</button>
+    <button class="success-home-link" onclick="navigate('home'); closeSuccess()">← Back to Home</button>
+  </div>
+</div>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
